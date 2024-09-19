@@ -2,9 +2,12 @@ Welcome to the Phy wiki!
 
 Esta documentação está escrita no arquivo README.MD
 
-melhorem esta documentação em prol de aprendenrem a utilizar o github. 
+melhorem esta documentação em prol de aprenderem a utilizar o github. 
 Sugiro abrirem o github em um browser mais convencional, para não precisar logar toda hora.
+----------------------
+#Glossário
 
+-------------------------------------
 o github nada mais é do que um gerenciador de versões. 
 assim todos podem sempre utilizar uma versão atualizada.
 
@@ -15,14 +18,16 @@ git clone (link deste repositório)
 
 exemplo:
 git clone https://github.com/guiguilhermegui/Phy/
+----------------------------------------------
 
-planilha interna de controle dos  **MANTER PRIVADO**
+planilha interna de controle dos arquivos **MANTER PRIVADO**
 https://docs.google.com/spreadsheets/d/1DhTg73ktZHrSQg7o4eASvCE-6WiPcOqsPFS_rhzUAtc/edit?usp=sharing
 
-----------------------------------
+--------------------------------------------
 PARTISAN ARTICLE https://www.annalsofgeophysics.eu/index.php/annals/article/view/7865/7039
-PARTISAN CODE https://github.com/lsschmidt/PARTISAN
 
+PARTISAN CODE https://github.com/lsschmidt/PARTISAN
+-----------------------------------------------
 
 Script macro planilha google bulk adicionar (várias fotos de uma só vez) https://github.com/meap158/sheets-helpers
 
