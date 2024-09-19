@@ -62,7 +62,7 @@ Duas opções trabalhar offline ou online
 
 ## online 
 
-colab.research.google.com/github/guiguilhermegui/Phy/blob/main/Chopper.ipynb
+https://colab.research.google.com/github/guiguilhermegui/Phy/blob/main/Chopper.ipynb
 
 ## offline
 ### anaconda 
