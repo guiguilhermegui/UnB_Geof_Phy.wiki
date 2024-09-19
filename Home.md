@@ -8,6 +8,8 @@ Sugiro abrirem o github em um browser mais convencional, para não precisar loga
 #Glossário
 
 -------------------------------------
+## GitHub
+
 o github nada mais é do que um gerenciador de versões. 
 assim todos podem sempre utilizar uma versão atualizada.
 
@@ -19,7 +21,14 @@ git clone (link deste repositório)
 exemplo:
 git clone https://github.com/guiguilhermegui/Phy/
 ----------------------------------------------
+## Python
 
+### anaconda
+
+
+### pip
+https://github.com/pypa/pip
+----------------
 planilha interna de controle dos arquivos **MANTER PRIVADO**
 https://docs.google.com/spreadsheets/d/1DhTg73ktZHrSQg7o4eASvCE-6WiPcOqsPFS_rhzUAtc/edit?usp=sharing
 
