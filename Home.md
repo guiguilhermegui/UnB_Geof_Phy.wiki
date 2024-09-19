@@ -2,10 +2,12 @@ Welcome to the Phy wiki!
 
 Esta documentação está escrita no arquivo README.MD
 
-melhorem esta documentação em prol de aprenderem a utilizar o github. 
+Melhorem esta documentação em prol de aprenderem a utilizar o github. 
 Sugiro abrirem o github em um browser mais convencional, para não precisar logar toda hora.
+
+
 ----------------------
-#Glossário
+# Roadmap 
 
 -------------------------------------
 ## GitHub
