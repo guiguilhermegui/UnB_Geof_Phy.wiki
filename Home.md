@@ -1,13 +1,20 @@
 Welcome to the Phy wiki!
 
-Esta documentação está escrita no arquivo README.MD
-
 Melhorem esta documentação em prol de aprenderem a utilizar o github. 
 Sugiro abrirem o github em um browser mais convencional, para não precisar logar toda hora.
 
 
-----------------------
-# Roadmap 
+------------------------------------
+# Roadmap 1
+
+ Equipamento QEMSCAN ✅---> Amostras de mão ✅---> Imagens QEMSCAN ✅---> Segmentação da imagem ❌⚠⚠🔃 ---> Partícula do mineral ✅ ---> PARTISAN 🔰⚠⚠🔃---> CSV e Imagem ✅---> Big Data Statistics❌⚠⚠🔃
+
+
+
+Roadmap Segmentação da imagem ❌⚠⚠🔃
+
+Procurar app
+
 
 -------------------------------------
 ## GitHub
@@ -23,8 +30,14 @@ git clone (link deste repositório)
 exemplo:
 git clone https://github.com/guiguilhermegui/Phy/
 ----------------------------------------------
-## Python
+# Python
 
+Duas opções trabalhar offline ou online
+
+## online 
+
+
+offline
 ### anaconda
 https://github.com/conda/conda?tab=readme-ov-file
 
