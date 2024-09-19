@@ -6,18 +6,33 @@ Sugiro abrirem o github em um browser mais convencional, para não precisar loga
 
 ------------------------------------
 # Roadmap 1
+## Estrutura de dependências do projeto e andamento
 
  Equipamento QEMSCAN ✅---> Amostras de mão ✅---> Imagens QEMSCAN ✅---> Segmentação da imagem ❌⚠⚠🔃 ---> Partícula do mineral ✅ ---> PARTISAN 🔰⚠⚠🔃---> CSV e Imagem ✅---> Big Data Statistics❌⚠⚠🔃
 
 
 
-Roadmap Segmentação da imagem ❌⚠⚠🔃
+## Roadmap Segmentação da imagem ❌⚠⚠🔃
 
-Procurar app
+### Procurar app que atinja o objetivo 
+Matlab, Python, Java, ...
+
+### Matlab
+
+ #### Alicativo 1 com watershed
+
+ #### Aplicativo 2
+
+### Python 
+
+ #### Biblioteca Pillow
+ 
+ #### Aplicativo 2 com  
+
 
 
 -------------------------------------
-## GitHub
+# GitHub
 
 o github nada mais é do que um gerenciador de versões. 
 assim todos podem sempre utilizar uma versão atualizada.
@@ -36,6 +51,7 @@ Duas opções trabalhar offline ou online
 
 ## online 
 
+colab.research.google.com/github/guiguilhermegui/Phy/blob/main/Chopper.ipynb
 
 offline
 ### anaconda
