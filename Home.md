@@ -5,29 +5,31 @@ Sugiro abrirem o github em um browser mais convencional, para não precisar loga
 
 
 ------------------------------------
-# Roadmap 1
-## Estrutura de dependências do projeto e andamento
+# Roadmaps
 
- Equipamento QEMSCAN ✅---> Amostras de mão ✅---> Imagens QEMSCAN ✅---> Segmentação da imagem ❌⚠⚠🔃 ---> Partícula do mineral ✅ ---> PARTISAN 🔰⚠⚠🔃---> CSV e Imagem ✅---> Big Data Statistics❌⚠⚠🔃
+## Pipeline dependências do projeto e andamento
+
+ Equipamento QEMSCAN ✅---> Amostras de mão ✅---> Imagens QEMSCAN ✅---> Segmentação da imagem ❌ ---> Partícula do mineral ✅ ---> PARTISAN🔝---> CSV e Imagem ✅---> Big Data Statistics❌
 
 
 
-## Roadmap Segmentação da imagem ❌⚠⚠🔃
+## Roadmap Chopper
 
-### Procurar app que atinja o objetivo 
-Matlab, Python, Java, ...
+Procurar app que atinja o objetivo 
+Matlab, Python, Java, ... 
+Comentar soluções cada dia trabalhar em duas soluções diferentes até a primeira funcionar
 
 ### Matlab
 
- #### Alicativo 1 com watershed
+ Alicativo 1 com watershed
 
- #### Aplicativo 2
+ Aplicativo 2
 
 ### Python 
 
- #### Biblioteca Pillow
+ Biblioteca Pillow
  
- #### Aplicativo 2 com  
+ Aplicativo 2 com  
 
 
 
@@ -53,20 +55,27 @@ Duas opções trabalhar offline ou online
 
 colab.research.google.com/github/guiguilhermegui/Phy/blob/main/Chopper.ipynb
 
-offline
-### anaconda
+## offline
+### anaconda 
 https://github.com/conda/conda?tab=readme-ov-file
 
-### pip
+### pip 
 https://github.com/pypa/pip
+
 ----------------
-planilha interna de controle dos arquivos **MANTER PRIVADO**
-https://docs.google.com/spreadsheets/d/1DhTg73ktZHrSQg7o4eASvCE-6WiPcOqsPFS_rhzUAtc/edit?usp=sharing
+
+
+planilha interna de controle dos arquivos RDI **MANTER PRIVADO** https://docs.google.com/spreadsheets/d/1DhTg73ktZHrSQg7o4eASvCE-6WiPcOqsPFS_rhzUAtc/edit?usp=sharing
+
 
 --------------------------------------------
+
+
 PARTISAN ARTICLE https://www.annalsofgeophysics.eu/index.php/annals/article/view/7865/7039
 
 PARTISAN CODE https://github.com/lsschmidt/PARTISAN
+
+
 -----------------------------------------------
 
 Script macro planilha google bulk adicionar (várias fotos de uma só vez) https://github.com/meap158/sheets-helpers
