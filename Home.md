@@ -9,7 +9,15 @@ Sugiro abrirem o github em um browser mais convencional, para não precisar loga
 
 ## Pipeline dependências do projeto e andamento
 
- Equipamento QEMSCAN ✅---> Amostras de mão ✅---> Imagens QEMSCAN ✅---> Segmentação da imagem ❌ ---> Partícula do mineral ✅ ---> PARTISAN🔝---> CSV e Imagem ✅---> Big Data Statistics❌
+Equipamento QEMSCAN ✅---> 
+Amostras de mão ✅---> 
+Imagens QEMSCAN ✅---> 
+Segmentação da imagem (CHOPPER)        **ESTAMOS AQUI** ❌ ---> 
+Partícula do mineral ✅ ---> 
+PARTISAN (MATLAB)🔝---> 
+CSV e Imagem ✅---> 
+Big Data Statistics❌
+Resposta sobre porosidades😎😅
 
 
 
@@ -24,6 +32,7 @@ Comentar soluções cada dia trabalhar em duas soluções diferentes até a prim
  Alicativo 1 com watershed
 
  Aplicativo 2
+
 
 ### Python 
 
