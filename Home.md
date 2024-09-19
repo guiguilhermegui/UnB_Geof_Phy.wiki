@@ -24,7 +24,7 @@ git clone https://github.com/guiguilhermegui/Phy/
 ## Python
 
 ### anaconda
-
+https://github.com/conda/conda?tab=readme-ov-file
 
 ### pip
 https://github.com/pypa/pip
