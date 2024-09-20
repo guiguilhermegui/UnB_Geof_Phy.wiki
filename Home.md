@@ -56,6 +56,7 @@ git clone (link deste repositório)
 
 exemplo:
 git clone https://github.com/guiguilhermegui/Phy/
+
 ----------------------------------------------
 ## 1.1 Python
 
@@ -72,19 +73,19 @@ https://github.com/conda/conda?tab=readme-ov-file
 #### pip 
 https://github.com/pypa/pip
 
+
 ----------------
 
 # Acompanhamento
 
 planilha interna de controle dos arquivos RDI **MANTER PRIVADO** https://docs.google.com/spreadsheets/d/1DhTg73ktZHrSQg7o4eASvCE-6WiPcOqsPFS_rhzUAtc/edit?usp=sharing
 
-
 PARTISAN ARTICLE https://www.annalsofgeophysics.eu/index.php/annals/article/view/7865/7039
 PARTISAN CODE https://github.com/lsschmidt/PARTISAN
 
 
 -----------------------------------------------
-
+##
 Script macro planilha google bulk adicionar (várias fotos de uma só vez) https://github.com/meap158/sheets-helpers
 
 GIMP https://github.com/GNOME/gimp
