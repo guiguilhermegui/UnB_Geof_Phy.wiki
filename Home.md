@@ -18,10 +18,12 @@ PARTISAN (MATLAB)🔝--->
 CSV e Imagem ✅---> 
 Big Data Statistics❌
 Resposta sobre porosidades😎😅
-![Imagem do WhatsApp de 2024-09-19 à(s) 17 47 57_4597a481](https://github.com/user-attachments/assets/1e95a4b9-6981-4dd3-9e75-274579c8b49f)
+
+![image](https://github.com/user-attachments/assets/4d45346c-57e2-4f3c-b48e-748b3213f34b)
 
 
 ## Roadmap Chopper
+![image](https://github.com/user-attachments/assets/c67ec767-3e55-48f5-a60b-11b991473185)
 
 Procurar app que atinja o objetivo 
 Matlab, Python, Java, ... 
