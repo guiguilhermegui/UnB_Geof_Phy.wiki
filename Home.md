@@ -18,7 +18,7 @@ PARTISAN (MATLAB)🔝--->
 CSV e Imagem ✅---> 
 Big Data Statistics❌
 Resposta sobre porosidades😎😅
-
+![Imagem do WhatsApp de 2024-09-19 à(s) 17 47 57_4597a481](https://github.com/user-attachments/assets/1e95a4b9-6981-4dd3-9e75-274579c8b49f)
 
 
 ## Roadmap Chopper
@@ -77,14 +77,21 @@ https://github.com/pypa/pip
 ----------------
 
 # Acompanhamento
-## Documentação
+## Documentação 
 
+
+https://www.notion.so/Partisan-MATLAB-Octave-3e272658209643e3b8e50d1874736a19
+(retirar do notion quase tudo e colocar na wiki, utilizar como gestor de processos)
 https://github.com/guiguilhermegui/Phy/wiki/Home
+
+Atas (por enquanto tmb)
+https://docs.google.com/document/d/1JNMaP4nVhGl6PC7KNTJAcihcg8J8-RRm7BUf990kBJE/edit
 
 planilha interna de controle dos arquivos RDI **MANTER PRIVADO** https://docs.google.com/spreadsheets/d/1DhTg73ktZHrSQg7o4eASvCE-6WiPcOqsPFS_rhzUAtc/edit?usp=sharing
 
 PARTISAN ARTICLE https://www.annalsofgeophysics.eu/index.php/annals/article/view/7865/7039
 PARTISAN CODE https://github.com/lsschmidt/PARTISAN
+
 
 
 -----------------------------------------------
