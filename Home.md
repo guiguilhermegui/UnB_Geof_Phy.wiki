@@ -71,6 +71,10 @@ Duas opções trabalhar offline ou online
 ### online e sem dor de cabeça
 
 https://colab.research.google.com/github/guiguilhermegui/Phy/blob/main/Chopper.ipynb
+
+tutorial
+https://www.youtube.com/watch?v=eLhy3_d2UPo
+
 observe o botão link do colab
 ![botão colab](https://github.com/user-attachments/assets/d6ad32a0-b2d5-4c3d-afdc-246ab83f2203)
 
