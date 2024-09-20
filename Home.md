@@ -31,7 +31,7 @@ Comentar soluções cada dia trabalhar em duas soluções diferentes até a prim
 
  App 1 Biblioteca Pillow https://github.com/python-pillow/Pillow
  
- App 2 Bibliotecas CV2 KMeans https://github.com/makelove/OpenCV-Python-Tutorial (chinês, usar tradução ou procurar similar)
+ App 2 Bibliotecas CV2 sklearn KMeans https://github.com/makelove/OpenCV-Python-Tutorial (chinês, usar tradução ou procurar similar)
 
 
 
