@@ -19,11 +19,11 @@ CSV e Imagem ✅--->
 Big Data Statistics❌
 Resposta sobre porosidades😎😅
 
-![image](https://github.com/user-attachments/assets/4d45346c-57e2-4f3c-b48e-748b3213f34b)
+![image_roadmap](https://github.com/user-attachments/assets/4d45346c-57e2-4f3c-b48e-748b3213f34b)
 
 
 ## Roadmap Chopper
-![image](https://github.com/user-attachments/assets/c67ec767-3e55-48f5-a60b-11b991473185)
+![image_estrutura_pastas_projeto](https://github.com/user-attachments/assets/c67ec767-3e55-48f5-a60b-11b991473185)
 
 Procurar app que atinja o objetivo 
 Matlab, Python, Java, ... 
@@ -82,7 +82,7 @@ https://github.com/pypa/pip
 # 2.0 Acompanhamento
 ## 2.1 Documentação 
 
-![image_Permissions](https://github.com/user-attachments/assets/e853f6ba-a85f-45d2-9b48-d42075a07690)
+![image_Permissions](https://github.com/user-attachments/assets/a6394f49-e1b5-4cf6-a942-12b3988db033)
 
 
 https://www.notion.so/Partisan-MATLAB-Octave-3e272658209643e3b8e50d1874736a19
