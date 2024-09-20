@@ -82,7 +82,7 @@ https://github.com/pypa/pip
 # 2.0 Acompanhamento
 ## 2.1 Documentação 
 
-![image](https://github.com/user-attachments/assets/ff10e4e4-1414-4ed2-840f-423556b6f16b)
+![image_Permissions](https://github.com/user-attachments/assets/e853f6ba-a85f-45d2-9b48-d42075a07690)
 
 
 https://www.notion.so/Partisan-MATLAB-Octave-3e272658209643e3b8e50d1874736a19
