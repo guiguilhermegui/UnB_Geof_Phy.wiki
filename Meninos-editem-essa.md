@@ -1,5 +1,7 @@
 Welcome to the Phy wiki!
 
+Home Table Of Contents ‐ mover tópicos para nova página e linkar nessa quando só restar links, mover conteúdo( links) para a pasta HOME
+
 Melhorem esta documentação em prol de aprenderem a utilizar o github. 
 Sugiro abrirem o github em um browser mais convencional, para não precisar logar toda hora.
 
