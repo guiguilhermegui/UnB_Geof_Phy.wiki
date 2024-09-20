@@ -44,7 +44,8 @@ Comentar soluções cada dia trabalhar em duas soluções diferentes até a prim
  App 2 com  https://github.com/adikhosla/feature-extraction
 
 -------------------------------------
-# Documentação
+# Documentação e montagem
+
 
 ## 1.0 GitHub
 
@@ -78,8 +79,10 @@ https://github.com/pypa/pip
 
 ----------------
 
-# Acompanhamento
-## Documentação 
+# 2.0 Acompanhamento
+## 2.1 Documentação 
+
+![image](https://github.com/user-attachments/assets/ff10e4e4-1414-4ed2-840f-423556b6f16b)
 
 
 https://www.notion.so/Partisan-MATLAB-Octave-3e272658209643e3b8e50d1874736a19
@@ -94,10 +97,12 @@ planilha interna de controle dos arquivos RDI **MANTER PRIVADO** https://docs.go
 PARTISAN ARTICLE https://www.annalsofgeophysics.eu/index.php/annals/article/view/7865/7039
 PARTISAN CODE https://github.com/lsschmidt/PARTISAN
 
-
-
 -----------------------------------------------
-##
+## 2.2 Softwares Utilizados
+apps utilizados e com grande importância de execução durante o projeto
+
+Google Workspace
+
 Script macro planilha google bulk adicionar (várias fotos de uma só vez) https://github.com/meap158/sheets-helpers
 
 GIMP https://github.com/GNOME/gimp
