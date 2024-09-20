@@ -55,7 +55,7 @@ Comentar soluções cada dia trabalhar em duas soluções diferentes até a prim
 ----------------------------------------------
 ## [1.1 Python]()
 -------------------------
-## [2.0 Documentação}()
+## [2.0 Documentação}(https://github.com/guiguilhermegui/Phy/wiki/2.0-Documenta%C3%A7%C3%A3o)
 
 -----------------------------------------------
 ## 2.2 Softwares Utilizados
