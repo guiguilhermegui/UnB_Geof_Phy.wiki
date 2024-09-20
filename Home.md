@@ -27,20 +27,19 @@ Procurar app que atinja o objetivo
 Matlab, Python, Java, ... 
 Comentar soluções cada dia trabalhar em duas soluções diferentes até a primeira funcionar
 
-### Matlab
-
- Alicativo 1 com watershed
-
- Aplicativo 2
-
-
 ### Python 
 
- Biblioteca Pillow
+ App 1 Biblioteca Pillow https://github.com/python-pillow/Pillow
  
- Aplicativo 2 com  
+ App 2 Bibliotecas CV2 KMeans https://github.com/makelove/OpenCV-Python-Tutorial (chinês, usar tradução ou procurar similar)
 
 
+
+### Matlab
+
+ App 1 com watershed
+
+ App 2 com  https://github.com/adikhosla/feature-extraction
 
 -------------------------------------
 # GitHub
