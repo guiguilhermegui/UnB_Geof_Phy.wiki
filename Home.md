@@ -42,7 +42,9 @@ Comentar soluções cada dia trabalhar em duas soluções diferentes até a prim
  App 2 com  https://github.com/adikhosla/feature-extraction
 
 -------------------------------------
-# GitHub
+# Documentação
+
+## 1.0 GitHub
 
 o github nada mais é do que um gerenciador de versões. 
 assim todos podem sempre utilizar uma versão atualizada.
@@ -55,32 +57,29 @@ git clone (link deste repositório)
 exemplo:
 git clone https://github.com/guiguilhermegui/Phy/
 ----------------------------------------------
-# Python
+## 1.1 Python
 
 Duas opções trabalhar offline ou online
 
-## online 
+### online 
 
 https://colab.research.google.com/github/guiguilhermegui/Phy/blob/main/Chopper.ipynb
 
-## offline
-### anaconda 
+### offline
+#### anaconda 
 https://github.com/conda/conda?tab=readme-ov-file
 
-### pip 
+#### pip 
 https://github.com/pypa/pip
 
 ----------------
 
+# Acompanhamento
 
 planilha interna de controle dos arquivos RDI **MANTER PRIVADO** https://docs.google.com/spreadsheets/d/1DhTg73ktZHrSQg7o4eASvCE-6WiPcOqsPFS_rhzUAtc/edit?usp=sharing
 
 
---------------------------------------------
-
-
 PARTISAN ARTICLE https://www.annalsofgeophysics.eu/index.php/annals/article/view/7865/7039
-
 PARTISAN CODE https://github.com/lsschmidt/PARTISAN
 
 
