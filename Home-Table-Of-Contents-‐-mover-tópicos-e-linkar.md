@@ -49,35 +49,10 @@ Comentar soluções cada dia trabalhar em duas soluções diferentes até a prim
 -------------------------------------
 # Documentação e montagem
 
-#1.0 Github inserir link
+## [1.0 Github](https://github.com/guiguilhermegui/Phy/wiki/1.0-Github)
 ----------------------------------------------
-## 1.1 Python
-
-Duas opções trabalhar offline ou online
-
-### online e sem dor de cabeça
-
-https://colab.research.google.com/github/guiguilhermegui/Phy/blob/main/Chopper.ipynb
-
-tutorial
-https://www.youtube.com/watch?v=eLhy3_d2UPo
-
-observe o botão link do colab
-![botão colab](https://github.com/user-attachments/assets/d6ad32a0-b2d5-4c3d-afdc-246ab83f2203)
-
-configure isto aqui pra facilitar
-![changekey](https://github.com/user-attachments/assets/6a109d8d-4710-4f47-bcc1-d206d6f19a76)
-
-
-### offline
-#### anaconda 
-https://github.com/conda/conda?tab=readme-ov-file
-
-#### pip 
-https://github.com/pypa/pip
-
-
-----------------
+## [1.1 Python]()
+-------------------------
 
 # 2.0 Acompanhamento
 ## 2.1 Documentação 
