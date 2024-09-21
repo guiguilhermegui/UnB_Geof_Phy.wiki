@@ -7,14 +7,14 @@ Sugiro abrirem o github em um browser mais convencional, para não precisar loga
 
 
 ------------------------------------
-# [Objetivo e Roadmaps]()
+# [Objetivo e Roadmaps](https://github.com/guiguilhermegui/Phy/wiki/0.-Objetivos-e-Roadmaps)
 
 -------------------------------------
 # Documentação e montagem
 
 ## [1.0 Github](https://github.com/guiguilhermegui/Phy/wiki/1.0-Github)
 ----------------------------------------------
-## [1.1 Python]()
+## [1.1 Python](https://github.com/guiguilhermegui/Phy/wiki/1.1-Python)
 -------------------------
 ## [2.0 Documentação](https://github.com/guiguilhermegui/Phy/wiki/2.0-Documenta%C3%A7%C3%A3o)
 
