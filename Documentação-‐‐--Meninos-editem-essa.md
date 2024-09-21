@@ -19,14 +19,4 @@ Sugiro abrirem o github em um browser mais convencional, para não precisar loga
 ## [2.0 Documentação](https://github.com/guiguilhermegui/Phy/wiki/2.0-Documenta%C3%A7%C3%A3o)
 
 -----------------------------------------------
-## 2.2 Softwares Utilizados
-apps utilizados e com grande importância de execução durante o projeto
-
-Google Workspace
-
-Script macro planilha google bulk adicionar (várias fotos de uma só vez) https://github.com/meap158/sheets-helpers
-
-GIMP https://github.com/GNOME/gimp
-Plugin Gimp batch image https://github.com/alessandrofrancesconi/gimp-plugin-bimp
-
-App Windows Directory Lister https://github.com/SanderSade/DirLister
+## [2.2 Softwares utilizados]
